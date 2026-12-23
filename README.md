@@ -81,3 +81,9 @@ within the hour.
 - `server.json` — MCP Registry metadata
 - `pyproject.toml` — package metadata for the MCP client
 - `llms.txt` — short index for language-model readers
+
+## Glama listing
+
+[![ForgingStack Quorum MCP server](https://glama.ai/mcp/servers/ForgingStack/forgingstack-quorum/badges/score.svg)](https://glama.ai/mcp/servers/ForgingStack/forgingstack-quorum)
+
+Browse the server's tools and quality score on Glama, and test it online using the [MCP Inspector](https://glama.ai/mcp/inspector).
